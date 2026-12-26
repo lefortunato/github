@@ -1,0 +1,2 @@
+# Resolvendo Conflitos de Merge
+
